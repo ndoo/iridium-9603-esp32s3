@@ -1280,11 +1280,13 @@
 		)
 		(property "LCSC" "C5736265"
 			(at 154.5433 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "31"
@@ -1447,7 +1449,7 @@
 			(uuid "99f09a81-8cb7-4cfe-b40b-badcb75b1786")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c/777d8e37-f84d-47dc-aec9-4cf8a4dae330"
 					(reference "U7")
 					(unit 1)
@@ -1525,7 +1527,7 @@
 			(uuid "794c750a-572e-454e-98ed-bd238c7f8dca")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c/777d8e37-f84d-47dc-aec9-4cf8a4dae330"
 					(reference "#PWR026")
 					(unit 1)

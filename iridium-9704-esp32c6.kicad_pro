@@ -658,13 +658,13 @@
         "uuid": "e6eec977-217e-4fa6-984a-a8f513fed78c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U4",
     "variants": []
   },
   "sheets": [
     [
       "e6eec977-217e-4fa6-984a-a8f513fed78c",
-      "Root"
+      "iridium-9704-esp32c6"
     ],
     [
       "777d8e37-f84d-47dc-aec9-4cf8a4dae330",

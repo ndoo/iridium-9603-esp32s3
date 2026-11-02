@@ -384,7 +384,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.iridium.com/products/iridium-certus-9704/"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -442,43 +442,6 @@
 				)
 			)
 			(symbol "Iridium_9704_1_1"
-				(pin power_in line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin passive line
 					(at 17.78 17.78 180)
 					(length 2.54)
@@ -490,25 +453,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -570,25 +514,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin output line
 					(at -17.78 22.86 0)
 					(length 2.54)
@@ -618,25 +543,6 @@
 						)
 					)
 					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -680,25 +586,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin output line
 					(at -17.78 -10.16 0)
 					(length 2.54)
@@ -728,44 +615,6 @@
 						)
 					)
 					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -827,25 +676,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin input line
 					(at -17.78 7.62 0)
 					(length 2.54)
@@ -875,25 +705,6 @@
 						)
 					)
 					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -994,44 +805,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at -7.62 35.56 270)
 					(length 2.54)
@@ -1050,232 +823,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 35.56 270)
-					(length 2.54)
-					(name "V_BAT_MAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_MAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_MAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 35.56 270)
-					(length 2.54)
-					(hide yes)
-					(name "V_BAT_PA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin passive line
 					(at 17.78 22.86 180)
 					(length 2.54)
@@ -1287,44 +834,6 @@
 						)
 					)
 					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "48"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1541,139 +1050,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "63"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "64"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "65"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "66"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin no_connect line
 					(at -7.62 25.4 270)
 					(length 2.54)
@@ -1826,120 +1202,6 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "75"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "76"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "77"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "78"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "79"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "80"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin no_connect line
 					(at -2.54 22.86 270)
 					(length 2.54)
@@ -2085,6 +1347,60 @@
 						)
 					)
 					(number "88"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -35.56 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "[1,2,4,8,11,14,17,18,22,25,31,32,45,47,48,60-66,75-80]"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 35.56 270)
+					(length 2.54)
+					(name "V_BAT_MAIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "[34-36]"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 35.56 270)
+					(length 2.54)
+					(name "V_BAT_PA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "[37-44]"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3796,7 +3112,7 @@
 			(uuid "1000d37f-642a-432a-8439-220af6ca304c")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR03")
 					(unit 1)
@@ -3874,7 +3190,7 @@
 			(uuid "f52f5046-b8ad-4599-a2e8-a1088395e301")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR022")
 					(unit 1)
@@ -3951,11 +3267,13 @@
 		)
 		(property "LCSC" "C1557"
 			(at 180.34 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3965,7 +3283,7 @@
 			(uuid "5fd2a3d0-ddc1-4cd2-837b-54ecce97b90e")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C1")
 					(unit 1)
@@ -4044,7 +3362,7 @@
 			(uuid "8526b8ce-fadf-4267-adbd-0e771d5b2a4e")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR010")
 					(unit 1)
@@ -4123,7 +3441,7 @@
 			(uuid "1ed70eb0-23ca-45fe-b718-c962acd649b7")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR019")
 					(unit 1)
@@ -4201,7 +3519,7 @@
 			(uuid "dca501a5-92b7-49dd-bc59-e64439cae21a")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR017")
 					(unit 1)
@@ -4279,7 +3597,7 @@
 			(uuid "27eff779-cce7-436e-a15b-e43422610781")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR06")
 					(unit 1)
@@ -4357,7 +3675,7 @@
 			(uuid "2d0100a0-4ba4-441c-8934-b75748b9334f")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR021")
 					(unit 1)
@@ -4434,11 +3752,13 @@
 		)
 		(property "LCSC" "C1557"
 			(at 129.54 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -4448,7 +3768,7 @@
 			(uuid "4054f47e-3961-4758-8b53-ac6742a30242")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C8")
 					(unit 1)
@@ -4526,7 +3846,7 @@
 			(uuid "31d14fae-300e-44f5-a473-7b6e33134219")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR020")
 					(unit 1)
@@ -4603,11 +3923,13 @@
 		)
 		(property "LCSC" "C45783"
 			(at 78.74 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -4617,7 +3939,7 @@
 			(uuid "f3e6b8eb-b3b3-4d4b-9cf2-a72f086d70aa")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C12")
 					(unit 1)
@@ -4695,7 +4017,7 @@
 			(uuid "3f957cce-763d-40b8-9078-11e8a2c674e6")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR07")
 					(unit 1)
@@ -4773,7 +4095,7 @@
 			(uuid "2e5a1572-e1fd-4417-a490-7e854fa36ffb")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR02")
 					(unit 1)
@@ -4852,7 +4174,7 @@
 			(uuid "61c20a61-ffd9-4de7-aead-17a1ecab2b27")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR09")
 					(unit 1)
@@ -4929,11 +4251,13 @@
 		)
 		(property "LCSC" "C1525"
 			(at 116.84 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -4943,7 +4267,7 @@
 			(uuid "e94b6d80-d34f-425d-ac5a-fc8c98f06678")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C9")
 					(unit 1)
@@ -5021,7 +4345,7 @@
 			(uuid "0c65c5d4-8ba3-4d4d-bb3f-bcbc499bc987")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR05")
 					(unit 1)
@@ -5098,11 +4422,13 @@
 		)
 		(property "LCSC" "C19666"
 			(at 205.74 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -5112,7 +4438,7 @@
 			(uuid "60ea30eb-fedc-406c-b8eb-a010bc31cc6c")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C3")
 					(unit 1)
@@ -5187,7 +4513,7 @@
 				)
 			)
 		)
-		(pin "25"
+		(pin "[1,2,4,8,11,14,17,18,22,25,31,32,45,47,48,60-66,75-80]"
 			(uuid "7684e608-6dbb-4ac7-a155-e69ab107b107")
 		)
 		(pin "24"
@@ -5196,35 +4522,14 @@
 		(pin "26"
 			(uuid "abccefb6-c439-4e38-a392-f322779d9cde")
 		)
-		(pin "35"
+		(pin "[34-36]"
 			(uuid "3c6733e8-7b1d-4d93-a352-ce995d3db50f")
 		)
-		(pin "41"
+		(pin "[37-44]"
 			(uuid "999f491f-87cc-457f-ae43-04a0b119cc2d")
-		)
-		(pin "36"
-			(uuid "37b30ec6-3e10-4499-a8b7-9b65c3bbfa25")
-		)
-		(pin "37"
-			(uuid "726b162b-65ce-4cc2-b207-fbc66fce78ae")
-		)
-		(pin "38"
-			(uuid "28c5d252-8742-4c41-b175-33fb8a7d46ce")
-		)
-		(pin "40"
-			(uuid "71fb75b8-5183-4967-91fc-c6414c586420")
-		)
-		(pin "34"
-			(uuid "2168e2c3-982e-444d-ac9f-f3a2561427b8")
-		)
-		(pin "39"
-			(uuid "a7fb9bf2-1d7a-43d9-86c7-d7f0bd3bde01")
 		)
 		(pin "33"
 			(uuid "dd94edf1-d59a-448b-a529-2f1bb58cd385")
-		)
-		(pin "32"
-			(uuid "ec490ca8-d976-4c3d-b405-76b933178492")
 		)
 		(pin "28"
 			(uuid "0a8f62be-6cbf-452b-a2eb-2855af742088")
@@ -5234,9 +4539,6 @@
 		)
 		(pin "30"
 			(uuid "d0b8e455-b69e-46d2-a4f8-56d22a89eb94")
-		)
-		(pin "31"
-			(uuid "67c7040f-ba1a-4584-8c98-1f8e59f966f8")
 		)
 		(pin "27"
 			(uuid "d3a76eed-aa47-4f56-a458-d5d5e46468f4")
@@ -5265,24 +4567,6 @@
 		(pin "74"
 			(uuid "c54f3378-3259-4822-9f46-3f686d566219")
 		)
-		(pin "75"
-			(uuid "4992e9b8-b1e2-4c7e-a996-fd826f37d6bf")
-		)
-		(pin "76"
-			(uuid "57be01d2-a30d-4bc3-99d2-23cae3ceb9bd")
-		)
-		(pin "77"
-			(uuid "8d009256-63b3-400e-a8ac-325928e0fb06")
-		)
-		(pin "78"
-			(uuid "a40202d2-326d-4376-bc45-c75a6396cdff")
-		)
-		(pin "79"
-			(uuid "b03c8731-f67e-47c9-aca2-e74760e4ffb8")
-		)
-		(pin "80"
-			(uuid "cfd53021-0bcc-44e6-b26b-540a60138f27")
-		)
 		(pin "81"
 			(uuid "8fdf7f58-b227-4801-be68-a1f31802b9ba")
 		)
@@ -5307,26 +4591,8 @@
 		(pin "88"
 			(uuid "00a7d167-ecf0-4209-a9a0-633e5cd00c5a")
 		)
-		(pin "42"
-			(uuid "b357ec7e-38b2-433e-bd36-d325e9f63ee0")
-		)
-		(pin "43"
-			(uuid "cf68b1c1-68f7-4c60-a73f-cd7b08e67624")
-		)
-		(pin "44"
-			(uuid "86a8617e-29a7-41ca-9ed1-94a86b77a1db")
-		)
-		(pin "45"
-			(uuid "4348b451-2a61-4dc5-9a33-b91055149482")
-		)
 		(pin "46"
 			(uuid "d6503a43-f460-4a1d-b2fa-86c54284f781")
-		)
-		(pin "47"
-			(uuid "39128815-982a-4036-81a4-04d72fe99491")
-		)
-		(pin "48"
-			(uuid "7046358e-40b2-44d0-86d9-55f529a4849b")
 		)
 		(pin "49"
 			(uuid "07631c18-d85c-4a8e-9776-0f568df2aa44")
@@ -5361,32 +4627,8 @@
 		(pin "59"
 			(uuid "0a8d198d-0289-4572-acf5-b785a6e36c45")
 		)
-		(pin "60"
-			(uuid "116552f4-1860-4883-be4c-69ac39b9bb07")
-		)
-		(pin "61"
-			(uuid "2ef74bde-27d8-49f6-8ab7-9ba53a9c7782")
-		)
-		(pin "62"
-			(uuid "5ac233c9-e754-4da5-b3d1-31c6b2477fe5")
-		)
-		(pin "63"
-			(uuid "bdc69021-0321-4b9e-9e70-7dfa89a8eb5d")
-		)
-		(pin "64"
-			(uuid "21f5ce68-cf8b-4087-b55d-d556ee3e4ce1")
-		)
-		(pin "65"
-			(uuid "20111288-583b-451e-88b3-3c8f0df75cbf")
-		)
-		(pin "66"
-			(uuid "b32b0656-efc5-4928-ac2c-72c8c3378f87")
-		)
 		(pin "15"
 			(uuid "509147fb-6d98-4790-8347-a97a3c84949c")
-		)
-		(pin "14"
-			(uuid "f203b86e-ed57-4ccb-b985-7fa5224760ef")
 		)
 		(pin "13"
 			(uuid "af79a5d5-7466-49cf-940b-f91f6f51bcbd")
@@ -5394,17 +4636,11 @@
 		(pin "12"
 			(uuid "ee7de8b7-aa02-4e3c-be6b-8cabca2eafd2")
 		)
-		(pin "11"
-			(uuid "dcdf9da2-ebce-4eb6-9ab5-0529ac216097")
-		)
 		(pin "10"
 			(uuid "83212f94-17a5-4607-b741-a97cde255fb8")
 		)
 		(pin "9"
 			(uuid "b09c5351-701b-4894-9cce-b1e043def823")
-		)
-		(pin "8"
-			(uuid "98fada5e-6a59-4fec-ba72-a8de5f6735ee")
 		)
 		(pin "7"
 			(uuid "d8792d1d-ec78-4690-81b7-7666d79c662d")
@@ -5415,26 +4651,11 @@
 		(pin "5"
 			(uuid "7c8c4d1c-4034-4847-bb06-599e6afde662")
 		)
-		(pin "4"
-			(uuid "59d038f8-9dfe-45ca-8f7a-c271c715c5d9")
-		)
 		(pin "3"
 			(uuid "33bc5494-d322-49eb-a511-72bc5d1d56f1")
 		)
-		(pin "2"
-			(uuid "1cd99dfb-0e8c-448b-9102-31afd71716b8")
-		)
-		(pin "1"
-			(uuid "484d39f9-f548-4646-a7ae-c32f3babe303")
-		)
 		(pin "16"
 			(uuid "4c2d24c3-c2ee-48e8-9d90-e607a60c255a")
-		)
-		(pin "17"
-			(uuid "53034f80-60f1-45ee-95e2-eab083d03d8c")
-		)
-		(pin "18"
-			(uuid "0a2e2d9a-7b4b-4098-8896-9e5d129ead19")
 		)
 		(pin "19"
 			(uuid "a4c9f838-7704-4f2b-a9d8-6b56eec8a3df")
@@ -5445,14 +4666,11 @@
 		(pin "21"
 			(uuid "52bf32e7-95e2-4c15-a81d-a51440226205")
 		)
-		(pin "22"
-			(uuid "136edd08-856f-4ef0-a9e5-a7811bcfafbc")
-		)
 		(pin "23"
 			(uuid "152fe52e-7c04-44cf-be1c-bc22596100b5")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "U1")
 					(unit 1)
@@ -5529,11 +4747,13 @@
 		)
 		(property "LCSC" "C19666"
 			(at 104.14 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -5543,7 +4763,7 @@
 			(uuid "b6fe40b9-051f-49bf-a2bb-dde1c3e95a56")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C10")
 					(unit 1)
@@ -5621,7 +4841,7 @@
 			(uuid "929fa6c1-3c7e-4188-8f96-d8f96283a8e6")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR04")
 					(unit 1)
@@ -5699,7 +4919,7 @@
 			(uuid "9b0c2430-410a-431c-a26d-64260788afaa")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#FLG01")
 					(unit 1)
@@ -5776,11 +4996,13 @@
 		)
 		(property "LCSC" "C45783"
 			(at 231.14 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -5790,7 +5012,7 @@
 			(uuid "91c91862-a1a4-40bd-abea-d637e08e2640")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C5")
 					(unit 1)
@@ -5868,7 +5090,7 @@
 			(uuid "2dac72c4-6ca6-4e67-977b-7afc73f5f00b")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR014")
 					(unit 1)
@@ -5946,7 +5168,7 @@
 			(uuid "6b4015db-722f-4681-8a80-927720d4dad0")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR08")
 					(unit 1)
@@ -6025,7 +5247,7 @@
 			(uuid "48ffb5ab-6389-4d6d-aa00-dd9b2cdc4457")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR016")
 					(unit 1)
@@ -6102,11 +5324,13 @@
 		)
 		(property "LCSC" "C45783"
 			(at 91.44 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6116,7 +5340,7 @@
 			(uuid "fc45d92c-7b43-4114-a252-8aa74b748b00")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C11")
 					(unit 1)
@@ -6193,11 +5417,13 @@
 		)
 		(property "LCSC" "C1525"
 			(at 193.04 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6207,7 +5433,7 @@
 			(uuid "7beeb62d-4310-4b05-b998-977da6bff622")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C2")
 					(unit 1)
@@ -6282,11 +5508,13 @@
 		)
 		(property "LCSC" "C2862740"
 			(at 104.14 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6305,7 +5533,7 @@
 			(uuid "6f7a5954-bdf1-4140-9287-fca1d925f850")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "U3")
 					(unit 1)
@@ -6383,7 +5611,7 @@
 			(uuid "d89370d0-8471-4366-b613-1cbe55a21dbf")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR013")
 					(unit 1)
@@ -6460,11 +5688,13 @@
 		)
 		(property "LCSC" "C1525"
 			(at 132.08 39.3762 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6474,7 +5704,7 @@
 			(uuid "06b9eec3-a571-4672-868f-8454467ef725")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C14")
 					(unit 1)
@@ -6552,7 +5782,7 @@
 			(uuid "bc4ea106-76b5-409b-8c23-af71d9068713")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR018")
 					(unit 1)
@@ -6629,11 +5859,13 @@
 		)
 		(property "LCSC" "C45783"
 			(at 243.84 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6643,7 +5875,7 @@
 			(uuid "df016dcd-9f5e-4b37-8b85-941b296626e8")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C6")
 					(unit 1)
@@ -6720,11 +5952,13 @@
 		)
 		(property "LCSC" "C19666"
 			(at 144.78 39.3762 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6734,7 +5968,7 @@
 			(uuid "ce2a590f-4a85-4f5d-af51-c7394ab1e41d")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C15")
 					(unit 1)
@@ -6812,7 +6046,7 @@
 			(uuid "31a86684-9d2f-410e-a3fa-2a0391091c63")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR01")
 					(unit 1)
@@ -6889,11 +6123,13 @@
 		)
 		(property "LCSC" "C496550"
 			(at 200.66 80.3031 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6903,7 +6139,7 @@
 			(uuid "b0f3d17b-7dfd-4ca3-baeb-b46d9232c2c1")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "J1")
 					(unit 1)
@@ -6981,7 +6217,7 @@
 			(uuid "e657b9d0-6c48-4d43-9c40-2c256ea20576")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR012")
 					(unit 1)
@@ -7059,7 +6295,7 @@
 			(uuid "c11baa97-6386-4b6b-b78a-1d9e36518e4c")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR011")
 					(unit 1)
@@ -7136,11 +6372,13 @@
 		)
 		(property "LCSC" "C1557"
 			(at 119.38 39.3762 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -7150,7 +6388,7 @@
 			(uuid "b4ca131f-29bf-451f-b383-fc54ce874bfc")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C13")
 					(unit 1)
@@ -7228,7 +6466,7 @@
 			(uuid "f794904c-cc3e-445c-96da-fa0fd246169a")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "#PWR015")
 					(unit 1)
@@ -7305,11 +6543,13 @@
 		)
 		(property "LCSC" "C45783"
 			(at 218.44 67.3162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -7319,7 +6559,7 @@
 			(uuid "03b6d73d-b9d3-4810-befd-4cecff13802e")
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(reference "C4")
 					(unit 1)
@@ -7366,7 +6606,7 @@
 			)
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(page "4")
 				)
@@ -7412,7 +6652,7 @@
 			)
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(page "3")
 				)
@@ -7458,7 +6698,7 @@
 			)
 		)
 		(instances
-			(project "iridium-9704-pcb"
+			(project "iridium-9704-esp32c6"
 				(path "/e6eec977-217e-4fa6-984a-a8f513fed78c"
 					(page "2")
 				)
