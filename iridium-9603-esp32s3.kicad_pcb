@@ -8858,6 +8858,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C5380972"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "87d73afc-ccff-450a-a89b-f1797c7d5ee8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/b183778c-e639-402b-9c4f-93187145d92a/307f95cb-1ea5-4dc3-a7f6-4c774adf0c50")
 		(sheetname "/GNSS/")
@@ -11175,6 +11187,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b27fcf9f-b508-4bb0-b260-d63fe1c346f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4153167"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0c7f7b02-c530-4ae2-a206-c07fe5610164")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18015,6 +18039,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C5222895"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "06690f59-0127-4617-82a6-c53037cffab2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Iridium*9603*")
 		(path "/e140b85b-2ddc-4c4e-883d-be1103cb8981")
 		(sheetname "/")
@@ -20155,7 +20191,7 @@
 				(pins "1" "2" "3" "4")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.379999 9)
@@ -21655,6 +21691,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f97ed616-d37c-4a7b-944c-87b70cbee192")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C496550"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "eb37a754-55a4-4849-9eb1-9229f6d6117f")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -7579,6 +7579,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C5222895"
+			(at 131.6833 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "20"
 			(uuid "c3c34beb-7dbb-45c9-a39e-76962ed58e78")
 		)
@@ -8083,6 +8092,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C496550"
+			(at 210.3004 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
