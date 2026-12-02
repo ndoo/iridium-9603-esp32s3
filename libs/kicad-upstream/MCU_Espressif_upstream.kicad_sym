@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -20.32 40.64 0)
+			(at 2.54 -35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20,18 +20,18 @@
 			)
 		)
 		(property "Value" "ESP32-S3-PICO-1-N8R2"
-			(at 20.32 40.64 0)
+			(at 2.54 -38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
-			(at 0 -43.18 0)
+			(at 0 -40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -52,7 +52,7 @@
 				)
 			)
 		)
-		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM, Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
+		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM (SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87,8 +87,8 @@
 		)
 		(symbol "ESP32-S3-PICO-1-N8R2_0_1"
 			(rectangle
-				(start -20.32 35.56)
-				(end 20.32 -35.56)
+				(start -20.32 33.02)
+				(end 20.32 -33.02)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -100,7 +100,7 @@
 		)
 		(symbol "ESP32-S3-PICO-1-N8R2_1_1"
 			(pin bidirectional line
-				(at -22.86 33.02 0)
+				(at -22.86 27.94 0)
 				(length 2.54)
 				(name "LNA_IN"
 					(effects
@@ -118,7 +118,7 @@
 				)
 			)
 			(pin input line
-				(at -22.86 30.48 0)
+				(at -22.86 22.86 0)
 				(length 2.54)
 				(name "CHIP_PU"
 					(effects
@@ -136,7 +136,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -22.86 25.4 0)
+				(at -22.86 17.78 0)
 				(length 2.54)
 				(name "GPIO0"
 					(effects
@@ -155,7 +155,7 @@
 				(alternate "RTC_GPIO0" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -22.86 22.86 0)
+				(at -22.86 15.24 0)
 				(length 2.54)
 				(name "GPIO1"
 					(effects
@@ -176,7 +176,7 @@
 				(alternate "TOUCH1" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 20.32 0)
+				(at -22.86 12.7 0)
 				(length 2.54)
 				(name "GPIO2"
 					(effects
@@ -197,7 +197,7 @@
 				(alternate "TOUCH2" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 17.78 0)
+				(at -22.86 10.16 0)
 				(length 2.54)
 				(name "GPIO3"
 					(effects
@@ -218,7 +218,7 @@
 				(alternate "TOUCH3" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 15.24 0)
+				(at -22.86 7.62 0)
 				(length 2.54)
 				(name "GPIO4"
 					(effects
@@ -239,7 +239,7 @@
 				(alternate "TOUCH4" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 12.7 0)
+				(at -22.86 5.08 0)
 				(length 2.54)
 				(name "GPIO5"
 					(effects
@@ -260,7 +260,7 @@
 				(alternate "TOUCH5" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 10.16 0)
+				(at -22.86 2.54 0)
 				(length 2.54)
 				(name "GPIO6"
 					(effects
@@ -281,7 +281,7 @@
 				(alternate "TOUCH6" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 7.62 0)
+				(at -22.86 0 0)
 				(length 2.54)
 				(name "GPIO7"
 					(effects
@@ -302,7 +302,7 @@
 				(alternate "TOUCH7" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 5.08 0)
+				(at -22.86 -2.54 0)
 				(length 2.54)
 				(name "GPIO8"
 					(effects
@@ -324,7 +324,7 @@
 				(alternate "TOUCH8" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 2.54 0)
+				(at -22.86 -5.08 0)
 				(length 2.54)
 				(name "GPIO9"
 					(effects
@@ -347,7 +347,7 @@
 				(alternate "TOUCH9" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 0 0)
+				(at -22.86 -7.62 0)
 				(length 2.54)
 				(name "GPIO10"
 					(effects
@@ -371,7 +371,7 @@
 				(alternate "TOUCH10" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -2.54 0)
+				(at -22.86 -10.16 0)
 				(length 2.54)
 				(name "GPIO11"
 					(effects
@@ -395,7 +395,7 @@
 				(alternate "TOUCH11" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -5.08 0)
+				(at -22.86 -12.7 0)
 				(length 2.54)
 				(name "GPIO12"
 					(effects
@@ -419,7 +419,7 @@
 				(alternate "TOUCH12" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -7.62 0)
+				(at -22.86 -15.24 0)
 				(length 2.54)
 				(name "GPIO13"
 					(effects
@@ -443,7 +443,7 @@
 				(alternate "TOUCH13" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -10.16 0)
+				(at -22.86 -17.78 0)
 				(length 2.54)
 				(name "GPIO14"
 					(effects
@@ -467,7 +467,7 @@
 				(alternate "TOUCH14" input line)
 			)
 			(pin power_in line
-				(at -2.54 38.1 270)
+				(at -2.54 35.56 270)
 				(length 2.54)
 				(name "VDD3P3_RTC"
 					(effects
@@ -485,7 +485,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 -27.94 0)
+				(at -22.86 -20.32 0)
 				(length 2.54)
 				(name "XTAL_32K_P"
 					(effects
@@ -507,7 +507,7 @@
 				(alternate "U0RTS" output line)
 			)
 			(pin passive line
-				(at -22.86 -33.02 0)
+				(at -22.86 -22.86 0)
 				(length 2.54)
 				(name "XTAL_32K_N"
 					(effects
@@ -529,7 +529,7 @@
 				(alternate "U0CTS" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -12.7 0)
+				(at -22.86 -25.4 0)
 				(length 2.54)
 				(name "GPIO17"
 					(effects
@@ -550,7 +550,7 @@
 				(alternate "U1TXD" output line)
 			)
 			(pin bidirectional line
-				(at -22.86 -15.24 0)
+				(at -22.86 -27.94 0)
 				(length 2.54)
 				(name "GPIO18"
 					(effects
@@ -572,7 +572,7 @@
 				(alternate "U1RXD" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -17.78 0)
+				(at 22.86 20.32 180)
 				(length 2.54)
 				(name "GPIO19/USB_D-"
 					(effects
@@ -594,7 +594,7 @@
 				(alternate "U1RTS" output line)
 			)
 			(pin bidirectional line
-				(at -22.86 -20.32 0)
+				(at 22.86 17.78 180)
 				(length 2.54)
 				(name "GPIO20/USB_D+"
 					(effects
@@ -616,7 +616,7 @@
 				(alternate "U1CTS" input line)
 			)
 			(pin bidirectional line
-				(at -22.86 -22.86 0)
+				(at 22.86 15.24 180)
 				(length 2.54)
 				(name "GPIO21"
 					(effects
@@ -635,7 +635,7 @@
 				(alternate "RTC_GPIO21" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 22.86 180)
+				(at 22.86 12.7 180)
 				(length 2.54)
 				(name "SPICS1"
 					(effects
@@ -654,7 +654,7 @@
 				(alternate "GPIO26" bidirectional line)
 			)
 			(pin power_out line
-				(at 22.86 27.94 180)
+				(at 22.86 25.4 180)
 				(length 2.54)
 				(name "VDD_SPI"
 					(effects
@@ -672,7 +672,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -17.78 -35.56 90)
+				(at -17.78 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -691,7 +691,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -15.24 -35.56 90)
+				(at -15.24 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -710,7 +710,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -12.7 -35.56 90)
+				(at -12.7 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -729,7 +729,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -10.16 -35.56 90)
+				(at -10.16 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -748,7 +748,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -7.62 -35.56 90)
+				(at -7.62 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -767,7 +767,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -5.08 -35.56 90)
+				(at -5.08 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -786,7 +786,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 22.86 20.32 180)
+				(at 22.86 10.16 180)
 				(length 2.54)
 				(name "SPICLK_N"
 					(effects
@@ -807,7 +807,7 @@
 				(alternate "SUBSPICLK_N_DIFF" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 17.78 180)
+				(at 22.86 7.62 180)
 				(length 2.54)
 				(name "SPICLK_P"
 					(effects
@@ -828,7 +828,7 @@
 				(alternate "SUBSPICLK_P_DIFF" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 12.7 180)
+				(at 22.86 5.08 180)
 				(length 2.54)
 				(name "GPIO33"
 					(effects
@@ -849,7 +849,7 @@
 				(alternate "SUBSPIHD" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 10.16 180)
+				(at 22.86 2.54 180)
 				(length 2.54)
 				(name "GPIO34"
 					(effects
@@ -870,7 +870,7 @@
 				(alternate "SUBSPICS0" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 7.62 180)
+				(at 22.86 0 180)
 				(length 2.54)
 				(name "GPIO35"
 					(effects
@@ -891,7 +891,7 @@
 				(alternate "SUBSPID" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 5.08 180)
+				(at 22.86 -2.54 180)
 				(length 2.54)
 				(name "GPIO36"
 					(effects
@@ -912,7 +912,7 @@
 				(alternate "SUBSPICLK" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 2.54 180)
+				(at 22.86 -5.08 180)
 				(length 2.54)
 				(name "GPIO37"
 					(effects
@@ -933,7 +933,7 @@
 				(alternate "SUBSPIQ" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 0 180)
+				(at 22.86 -7.62 180)
 				(length 2.54)
 				(name "GPIO38"
 					(effects
@@ -953,7 +953,7 @@
 				(alternate "SUBSPIWP" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 -5.08 180)
+				(at 22.86 -10.16 180)
 				(length 2.54)
 				(name "MTCK"
 					(effects
@@ -974,7 +974,7 @@
 				(alternate "SUBSPICS1" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 -7.62 180)
+				(at 22.86 -12.7 180)
 				(length 2.54)
 				(name "MTDO"
 					(effects
@@ -994,7 +994,7 @@
 				(alternate "GPIO40" bidirectional line)
 			)
 			(pin power_in line
-				(at 2.54 38.1 270)
+				(at 2.54 35.56 270)
 				(length 2.54)
 				(name "VDD3P3_CPU"
 					(effects
@@ -1012,7 +1012,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 22.86 -10.16 180)
+				(at 22.86 -15.24 180)
 				(length 2.54)
 				(name "MTDI"
 					(effects
@@ -1032,7 +1032,7 @@
 				(alternate "GPIO41" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 -12.7 180)
+				(at 22.86 -17.78 180)
 				(length 2.54)
 				(name "MTMS"
 					(effects
@@ -1051,7 +1051,7 @@
 				(alternate "GPIO42" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 -17.78 180)
+				(at 22.86 -20.32 180)
 				(length 2.54)
 				(name "U0TXD"
 					(effects
@@ -1071,7 +1071,7 @@
 				(alternate "GPIO43" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 22.86 -20.32 180)
+				(at 22.86 -22.86 180)
 				(length 2.54)
 				(name "U0RXD"
 					(effects
@@ -1127,7 +1127,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 5.08 -35.56 90)
+				(at 5.08 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -1146,7 +1146,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 -35.56 90)
+				(at 7.62 -33.02 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -1165,7 +1165,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -38.1 90)
+				(at 0 -35.56 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -1183,7 +1183,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 38.1 270)
+				(at -7.62 35.56 270)
 				(length 2.54)
 				(name "VDD3P3"
 					(effects
@@ -1201,7 +1201,7 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 38.1 270)
+				(at 7.62 35.56 270)
 				(length 2.54)
 				(name "VDDA"
 					(effects
@@ -1224,7 +1224,7 @@
 	(symbol "ESP32-S3-PICO-1-N8R8"
 		(extends "ESP32-S3-PICO-1-N8R2")
 		(property "Reference" "U"
-			(at -20.32 40.64 0)
+			(at 2.54 -35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1235,18 +1235,18 @@
 			)
 		)
 		(property "Value" "ESP32-S3-PICO-1-N8R8"
-			(at 20.32 40.64 0)
+			(at 2.54 -38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
-			(at 0 -43.18 0)
+			(at 0 -40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
