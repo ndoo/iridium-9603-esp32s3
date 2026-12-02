@@ -74,15 +74,7 @@
           ""
         ],
         [
-          "courtyards_overlap|150025000|102785000|979464bd-92de-4560-af49-73f2d6ca95b6|d7d4f5ea-de3a-4f0e-93c0-cfb2d9702f4e",
-          ""
-        ],
-        [
-          "courtyards_overlap|154785339|102785000|969d5567-717a-4358-83ec-1f7235f02291|d7d4f5ea-de3a-4f0e-93c0-cfb2d9702f4e",
-          ""
-        ],
-        [
-          "courtyards_overlap|162957564|68773719|3932fc86-cf32-421d-8750-0aa1e1764ca7|c64b2f74-679c-4a3e-a5f8-d64079ab9d6d",
+          "courtyards_overlap|162957564|68773719|3932fc86-cf32-421d-8750-0aa1e1764ca7|ec32fefd-b702-4019-8fa3-024163e67b3c",
           ""
         ],
         [
@@ -96,6 +88,10 @@
         [
           "silk_edge_clearance|167520000|81120000|2c6d706d-3f21-4306-8fff-305749673e17|6dda10e6-9e00-4fbb-ab28-4e1075212550",
           "D4 side-view LED overhangs the board edge"
+        ],
+        [
+          "silk_overlap|141560000|78450001|1bbfb150-6262-4ffd-8f05-9a6195c78889|580bb44b-6470-483a-8a04-b5df2083b4fa",
+          ""
         ]
       ],
       "meta": {

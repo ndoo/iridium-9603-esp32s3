@@ -4738,7 +4738,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 121.92) (xy 246.38 121.92)
+			(xy 223.52 121.92) (xy 228.6 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4968,7 +4968,7 @@
 	)
 	(global_label "GNSS_TXO"
 		(shape input)
-		(at 246.38 121.92 0)
+		(at 228.6 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4977,7 +4977,7 @@
 		)
 		(uuid "04ec6e1c-78e3-444d-80c4-7022d96cea49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.38 121.92 0)
+			(at 228.6 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5369,8 +5369,8 @@
 			)
 		)
 	)
-	(global_label "J5_PWR_EN_N"
-		(shape bidirectional)
+	(global_label "I2C1_SCL"
+		(shape output)
 		(at 228.6 109.22 0)
 		(effects
 			(font
@@ -5680,8 +5680,8 @@
 			)
 		)
 	)
-	(global_label "I2C1_SCL"
-		(shape output)
+	(global_label "J5_PWR_EN_N"
+		(shape bidirectional)
 		(at 228.6 106.68 0)
 		(effects
 			(font
