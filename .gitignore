@@ -45,3 +45,7 @@ fp-info-cache
 # macOS and stray local history
 .DS_Store
 .history_trim/
+
+# JLCPCB plugin output (regenerated from the board)
+jlcpcb/gerber/
+jlcpcb/production_files/
