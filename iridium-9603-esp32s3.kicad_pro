@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.2,
-          "height": 0.5,
-          "width": 0.5
+          "drill": 0.0,
+          "height": 0.62,
+          "width": 0.56
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,44 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "copper_edge_clearance|145680000|122400000|a02c760d-b188-4c45-baae-ea83241e96af|43c0f13e-4d09-45a1-a8d7-22f0e2c435b8",
+          "J1 USB-C shell tab 0.1 mm from edge by footprint design"
+        ],
+        [
+          "copper_edge_clearance|154320000|122400000|a02c760d-b188-4c45-baae-ea83241e96af|c0830892-bfb0-4972-b960-3db2fe60c196",
+          "J1 USB-C shell tab 0.1 mm from edge by footprint design"
+        ],
+        [
+          "courtyards_overlap|142905000|90875000|4ddf4ac5-39ad-42ac-a6e7-bf8a130815bb|722f1369-fc58-42ae-b6c0-55aec9747000",
+          ""
+        ],
+        [
+          "courtyards_overlap|150025000|102785000|979464bd-92de-4560-af49-73f2d6ca95b6|d7d4f5ea-de3a-4f0e-93c0-cfb2d9702f4e",
+          ""
+        ],
+        [
+          "courtyards_overlap|154785339|102785000|969d5567-717a-4358-83ec-1f7235f02291|d7d4f5ea-de3a-4f0e-93c0-cfb2d9702f4e",
+          ""
+        ],
+        [
+          "courtyards_overlap|162957564|68773719|3932fc86-cf32-421d-8750-0aa1e1764ca7|c64b2f74-679c-4a3e-a5f8-d64079ab9d6d",
+          ""
+        ],
+        [
+          "silk_edge_clearance|167500000|76880000|2c6d706d-3f21-4306-8fff-305749673e17|75e7f0e6-7c1c-4dd1-bec8-900c64ab96af",
+          "D4 side-view LED overhangs the board edge"
+        ],
+        [
+          "silk_edge_clearance|167500000|81120000|2c6d706d-3f21-4306-8fff-305749673e17|1112c116-a07c-4830-975a-0d2a1aaa0b8a",
+          "D4 side-view LED overhangs the board edge"
+        ],
+        [
+          "silk_edge_clearance|167520000|81120000|2c6d706d-3f21-4306-8fff-305749673e17|6dda10e6-9e00-4fbb-ab28-4e1075212550",
+          "D4 side-view LED overhangs the board edge"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -132,7 +169,7 @@
         "max_error": 0.005,
         "min_clearance": 0.1,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.3,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.2,
@@ -142,10 +179,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1,
         "min_via_annular_width": 0.075,
-        "min_via_diameter": 0.3,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -197,6 +234,8 @@
         0.0,
         0.1,
         0.15,
+        0.2,
+        0.25,
         0.3,
         0.3472,
         0.5
@@ -498,7 +537,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "iridium-9704-esp32c6.kicad_pro",
+    "filename": "iridium-9603-esp32s3.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -516,11 +555,22 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.1,
+        "name": "RF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.347,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2
       }
     ],
     "meta": {
@@ -528,7 +578,24 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "RF",
+        "pattern": "RF*"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "Net-(U7-RF*"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "MCU_RF"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "Net-(AE1-A)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -653,25 +720,25 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "iridium-9704-esp32c6.kicad_sch",
-        "name": "iridium-9704-esp32c6",
+        "filename": "iridium-9603-esp32s3.kicad_sch",
+        "name": "iridium-9603-esp32s3",
         "uuid": "e6eec977-217e-4fa6-984a-a8f513fed78c"
       }
     ],
-    "used_designators": "U4",
+    "used_designators": "U1,TP1-2",
     "variants": []
   },
   "sheets": [
     [
       "e6eec977-217e-4fa6-984a-a8f513fed78c",
-      "iridium-9704-esp32c6"
+      "iridium-9603-esp32s3"
     ],
     [
-      "777d8e37-f84d-47dc-aec9-4cf8a4dae330",
+      "51413c58-e636-495d-996e-febfe7eb5e19",
       "MCU"
     ],
     [
-      "6e116e40-b025-4759-af69-1f0c9f8b5c10",
+      "b183778c-e639-402b-9c4f-93187145d92a",
       "GNSS"
     ],
     [

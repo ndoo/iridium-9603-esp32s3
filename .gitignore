@@ -41,3 +41,7 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# macOS and stray local history
+.DS_Store
+.history_trim/
