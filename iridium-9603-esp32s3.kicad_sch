@@ -7581,11 +7581,13 @@
 		)
 		(property "LCSC" "C5222895"
 			(at 131.6833 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "20"
@@ -8096,11 +8098,13 @@
 		)
 		(property "LCSC" "C496550"
 			(at 210.3004 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
