@@ -1,6 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "lcsc_imported") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/symbols/lcsc_imported.kicad_sym") (options "") (descr "LCSC Manager imported components"))
 	(lib (name "MCU_Espressif_upstream") (type "KiCad") (uri "${KIPRJMOD}/libs/kicad-upstream/MCU_Espressif_upstream.kicad_sym") (options "") (descr "ESP32-S3-PICO-1 symbols pending upstream in MCU_Espressif"))
-	(lib (name "iridium_local") (type "KiCad") (uri "${KIPRJMOD}/libs/iridium_local.kicad_sym") (options "") (descr "Project-local symbols"))
+	(lib (name "parts") (type "KiCad") (uri "${KIPRJMOD}/libs/parts.kicad_sym") (options "") (descr "Project parts without a KiCad library entry"))
 )

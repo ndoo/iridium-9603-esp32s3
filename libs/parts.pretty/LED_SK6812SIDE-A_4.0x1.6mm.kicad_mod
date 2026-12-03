@@ -171,4 +171,15 @@
 		(roundrect_rratio 0.15)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/snapmagic/3dmodels/SK6812SIDE-A--3DModel-STEP-269445.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )
