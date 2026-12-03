@@ -1500,7 +1500,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R8"
+		(symbol "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R2"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1517,7 +1517,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "ESP32-S3-PICO-1-N8R8"
+			(property "Value" "ESP32-S3-PICO-1-N8R2"
 				(at 2.54 -38.1 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1550,7 +1550,7 @@
 					)
 				)
 			)
-			(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 8MB Octal-SPI In-Package PSRAM (GPIO33-37 and SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
+			(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM (SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1583,7 +1583,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S3-PICO-1-N8R8_0_1"
+			(symbol "ESP32-S3-PICO-1-N8R2_0_1"
 				(rectangle
 					(start -20.32 33.02)
 					(end 20.32 -33.02)
@@ -1596,7 +1596,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S3-PICO-1-N8R8_1_1"
+			(symbol "ESP32-S3-PICO-1-N8R2_1_1"
 				(pin bidirectional line
 					(at -22.86 27.94 0)
 					(length 2.54)
@@ -6120,7 +6120,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R8")
+		(lib_id "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R2")
 		(at 200.66 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -6141,7 +6141,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-S3-PICO-1-N8R8"
+		(property "Value" "ESP32-S3-PICO-1-N8R2"
 			(at 203.2 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6174,7 +6174,7 @@
 				)
 			)
 		)
-		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 8MB Octal-SPI In-Package PSRAM (GPIO33-37 and SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
+		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM (SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
 			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6185,7 +6185,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7545129"
+		(property "LCSC" "C7558093"
 			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)

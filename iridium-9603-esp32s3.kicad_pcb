@@ -15073,7 +15073,7 @@
 				)
 			)
 		)
-		(property "Value" "ESP32-S3-PICO-1-N8R8"
+		(property "Value" "ESP32-S3-PICO-1-N8R2"
 			(at 0 4.8 0)
 			(layer "F.Fab")
 			(uuid "71ee6957-9310-4e91-91ba-e7f6e74bac7d")
@@ -15095,7 +15095,7 @@
 				)
 			)
 		)
-		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 8MB Octal-SPI In-Package PSRAM (GPIO33-37 and SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
+		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM (SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15106,7 +15106,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7545129"
+		(property "LCSC" "C7558093"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
