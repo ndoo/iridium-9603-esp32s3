@@ -1,10 +1,10 @@
-(footprint "SKY13330_QFN-12-1EP_2x2mm_P0.5mm_EP0.76x0.76mm"
+(footprint "Mini-Circuits_MT1818_QFN-12-1EP_2x2mm_P0.5mm_EP0.76x0.76mm"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Skyworks QFN, 12 pin, 2x2 mm, 0.5 mm pitch, 3 pads per side, 0.76 mm exposed pad; land pattern from SKY13330-397LF data sheet 201407E figure 8")
-	(tags "QFN NoLead Skyworks SKY13330")
+	(descr "Mini-Circuits MT1818 QFN, 12 pin, 2x2 mm, 0.5 mm pitch, 3 pads per side, 0.76 mm exposed pad; land pattern dimensioned from Skyworks SKY13330-397LF data sheet 201407E figure 8")
+	(tags "QFN NoLead Mini-Circuits MT1818 JSW2-63DR")
 	(property "Reference" "REF**"
 		(at 0 -2.4 0)
 		(layer "F.SilkS")
@@ -15,7 +15,7 @@
 			)
 		)
 	)
-	(property "Value" "SKY13330_QFN-12-1EP_2x2mm_P0.5mm_EP0.76x0.76mm"
+	(property "Value" "Mini-Circuits_MT1818_QFN-12-1EP_2x2mm_P0.5mm_EP0.76x0.76mm"
 		(at 0 2.4 0)
 		(layer "F.Fab")
 		(effects
@@ -25,7 +25,7 @@
 			)
 		)
 	)
-	(property "Datasheet" "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Products/601-700/SKY13330_397LF_201407E.pdf"
+	(property "Datasheet" "https://www.minicircuits.com/pdfs/JSW2-63DR+.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)

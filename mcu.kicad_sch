@@ -1500,14 +1500,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R8"
+		(symbol "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R2"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -20.32 40.64 0)
+				(at 2.54 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1517,19 +1517,19 @@
 					(justify left)
 				)
 			)
-			(property "Value" "ESP32-S3-PICO-1-N8R8"
-				(at 20.32 40.64 0)
+			(property "Value" "ESP32-S3-PICO-1-N8R2"
+				(at 2.54 -38.1 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
 			(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
-				(at 0 -43.18 0)
+				(at 0 -40.64 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1550,7 +1550,7 @@
 					)
 				)
 			)
-			(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 8MB Octal-SPI In-Package PSRAM (GPIO33-37 and SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
+			(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM (SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1583,10 +1583,10 @@
 					)
 				)
 			)
-			(symbol "ESP32-S3-PICO-1-N8R8_0_1"
+			(symbol "ESP32-S3-PICO-1-N8R2_0_1"
 				(rectangle
-					(start -20.32 35.56)
-					(end 20.32 -35.56)
+					(start -20.32 33.02)
+					(end 20.32 -33.02)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1596,9 +1596,9 @@
 					)
 				)
 			)
-			(symbol "ESP32-S3-PICO-1-N8R8_1_1"
+			(symbol "ESP32-S3-PICO-1-N8R2_1_1"
 				(pin bidirectional line
-					(at -22.86 33.02 0)
+					(at -22.86 27.94 0)
 					(length 2.54)
 					(name "LNA_IN"
 						(effects
@@ -1616,7 +1616,7 @@
 					)
 				)
 				(pin input line
-					(at -22.86 30.48 0)
+					(at -22.86 22.86 0)
 					(length 2.54)
 					(name "CHIP_PU"
 						(effects
@@ -1634,7 +1634,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -22.86 25.4 0)
+					(at -22.86 17.78 0)
 					(length 2.54)
 					(name "GPIO0"
 						(effects
@@ -1653,7 +1653,7 @@
 					(alternate "RTC_GPIO0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -22.86 22.86 0)
+					(at -22.86 15.24 0)
 					(length 2.54)
 					(name "GPIO1"
 						(effects
@@ -1674,7 +1674,7 @@
 					(alternate "TOUCH1" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 20.32 0)
+					(at -22.86 12.7 0)
 					(length 2.54)
 					(name "GPIO2"
 						(effects
@@ -1695,7 +1695,7 @@
 					(alternate "TOUCH2" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 17.78 0)
+					(at -22.86 10.16 0)
 					(length 2.54)
 					(name "GPIO3"
 						(effects
@@ -1716,7 +1716,7 @@
 					(alternate "TOUCH3" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 15.24 0)
+					(at -22.86 7.62 0)
 					(length 2.54)
 					(name "GPIO4"
 						(effects
@@ -1737,7 +1737,7 @@
 					(alternate "TOUCH4" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 12.7 0)
+					(at -22.86 5.08 0)
 					(length 2.54)
 					(name "GPIO5"
 						(effects
@@ -1758,7 +1758,7 @@
 					(alternate "TOUCH5" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 10.16 0)
+					(at -22.86 2.54 0)
 					(length 2.54)
 					(name "GPIO6"
 						(effects
@@ -1779,7 +1779,7 @@
 					(alternate "TOUCH6" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 7.62 0)
+					(at -22.86 0 0)
 					(length 2.54)
 					(name "GPIO7"
 						(effects
@@ -1800,7 +1800,7 @@
 					(alternate "TOUCH7" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 5.08 0)
+					(at -22.86 -2.54 0)
 					(length 2.54)
 					(name "GPIO8"
 						(effects
@@ -1822,7 +1822,7 @@
 					(alternate "TOUCH8" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 2.54 0)
+					(at -22.86 -5.08 0)
 					(length 2.54)
 					(name "GPIO9"
 						(effects
@@ -1845,7 +1845,7 @@
 					(alternate "TOUCH9" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 0 0)
+					(at -22.86 -7.62 0)
 					(length 2.54)
 					(name "GPIO10"
 						(effects
@@ -1869,7 +1869,7 @@
 					(alternate "TOUCH10" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -2.54 0)
+					(at -22.86 -10.16 0)
 					(length 2.54)
 					(name "GPIO11"
 						(effects
@@ -1893,7 +1893,7 @@
 					(alternate "TOUCH11" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -5.08 0)
+					(at -22.86 -12.7 0)
 					(length 2.54)
 					(name "GPIO12"
 						(effects
@@ -1917,7 +1917,7 @@
 					(alternate "TOUCH12" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -7.62 0)
+					(at -22.86 -15.24 0)
 					(length 2.54)
 					(name "GPIO13"
 						(effects
@@ -1941,7 +1941,7 @@
 					(alternate "TOUCH13" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -10.16 0)
+					(at -22.86 -17.78 0)
 					(length 2.54)
 					(name "GPIO14"
 						(effects
@@ -1965,7 +1965,7 @@
 					(alternate "TOUCH14" input line)
 				)
 				(pin power_in line
-					(at -2.54 38.1 270)
+					(at -2.54 35.56 270)
 					(length 2.54)
 					(name "VDD3P3_RTC"
 						(effects
@@ -1983,7 +1983,7 @@
 					)
 				)
 				(pin passive line
-					(at -22.86 -27.94 0)
+					(at -22.86 -20.32 0)
 					(length 2.54)
 					(name "XTAL_32K_P"
 						(effects
@@ -2005,7 +2005,7 @@
 					(alternate "U0RTS" output line)
 				)
 				(pin passive line
-					(at -22.86 -33.02 0)
+					(at -22.86 -22.86 0)
 					(length 2.54)
 					(name "XTAL_32K_N"
 						(effects
@@ -2027,7 +2027,7 @@
 					(alternate "U0CTS" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -12.7 0)
+					(at -22.86 -25.4 0)
 					(length 2.54)
 					(name "GPIO17"
 						(effects
@@ -2048,7 +2048,7 @@
 					(alternate "U1TXD" output line)
 				)
 				(pin bidirectional line
-					(at -22.86 -15.24 0)
+					(at -22.86 -27.94 0)
 					(length 2.54)
 					(name "GPIO18"
 						(effects
@@ -2070,7 +2070,7 @@
 					(alternate "U1RXD" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -17.78 0)
+					(at 22.86 20.32 180)
 					(length 2.54)
 					(name "GPIO19/USB_D-"
 						(effects
@@ -2092,7 +2092,7 @@
 					(alternate "U1RTS" output line)
 				)
 				(pin bidirectional line
-					(at -22.86 -20.32 0)
+					(at 22.86 17.78 180)
 					(length 2.54)
 					(name "GPIO20/USB_D+"
 						(effects
@@ -2114,7 +2114,7 @@
 					(alternate "U1CTS" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -22.86 0)
+					(at 22.86 15.24 180)
 					(length 2.54)
 					(name "GPIO21"
 						(effects
@@ -2133,7 +2133,7 @@
 					(alternate "RTC_GPIO21" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 22.86 180)
+					(at 22.86 12.7 180)
 					(length 2.54)
 					(name "SPICS1"
 						(effects
@@ -2152,7 +2152,7 @@
 					(alternate "GPIO26" bidirectional line)
 				)
 				(pin power_out line
-					(at 22.86 27.94 180)
+					(at 22.86 25.4 180)
 					(length 2.54)
 					(name "VDD_SPI"
 						(effects
@@ -2170,7 +2170,7 @@
 					)
 				)
 				(pin no_connect line
-					(at -17.78 -35.56 90)
+					(at -17.78 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2189,7 +2189,7 @@
 					)
 				)
 				(pin no_connect line
-					(at -15.24 -35.56 90)
+					(at -15.24 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2208,7 +2208,7 @@
 					)
 				)
 				(pin no_connect line
-					(at -12.7 -35.56 90)
+					(at -12.7 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2227,7 +2227,7 @@
 					)
 				)
 				(pin no_connect line
-					(at -10.16 -35.56 90)
+					(at -10.16 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2246,7 +2246,7 @@
 					)
 				)
 				(pin no_connect line
-					(at -7.62 -35.56 90)
+					(at -7.62 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2265,7 +2265,7 @@
 					)
 				)
 				(pin no_connect line
-					(at -5.08 -35.56 90)
+					(at -5.08 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2284,7 +2284,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 22.86 20.32 180)
+					(at 22.86 10.16 180)
 					(length 2.54)
 					(name "SPICLK_N"
 						(effects
@@ -2305,7 +2305,7 @@
 					(alternate "SUBSPICLK_N_DIFF" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 17.78 180)
+					(at 22.86 7.62 180)
 					(length 2.54)
 					(name "SPICLK_P"
 						(effects
@@ -2326,7 +2326,7 @@
 					(alternate "SUBSPICLK_P_DIFF" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 12.7 180)
+					(at 22.86 5.08 180)
 					(length 2.54)
 					(name "GPIO33"
 						(effects
@@ -2347,7 +2347,7 @@
 					(alternate "SUBSPIHD" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 10.16 180)
+					(at 22.86 2.54 180)
 					(length 2.54)
 					(name "GPIO34"
 						(effects
@@ -2368,7 +2368,7 @@
 					(alternate "SUBSPICS0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 7.62 180)
+					(at 22.86 0 180)
 					(length 2.54)
 					(name "GPIO35"
 						(effects
@@ -2389,7 +2389,7 @@
 					(alternate "SUBSPID" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 5.08 180)
+					(at 22.86 -2.54 180)
 					(length 2.54)
 					(name "GPIO36"
 						(effects
@@ -2410,7 +2410,7 @@
 					(alternate "SUBSPICLK" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 2.54 180)
+					(at 22.86 -5.08 180)
 					(length 2.54)
 					(name "GPIO37"
 						(effects
@@ -2431,7 +2431,7 @@
 					(alternate "SUBSPIQ" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 0 180)
+					(at 22.86 -7.62 180)
 					(length 2.54)
 					(name "GPIO38"
 						(effects
@@ -2451,7 +2451,7 @@
 					(alternate "SUBSPIWP" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 -5.08 180)
+					(at 22.86 -10.16 180)
 					(length 2.54)
 					(name "MTCK"
 						(effects
@@ -2472,7 +2472,7 @@
 					(alternate "SUBSPICS1" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 -7.62 180)
+					(at 22.86 -12.7 180)
 					(length 2.54)
 					(name "MTDO"
 						(effects
@@ -2492,7 +2492,7 @@
 					(alternate "GPIO40" bidirectional line)
 				)
 				(pin power_in line
-					(at 2.54 38.1 270)
+					(at 2.54 35.56 270)
 					(length 2.54)
 					(name "VDD3P3_CPU"
 						(effects
@@ -2510,7 +2510,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 22.86 -10.16 180)
+					(at 22.86 -15.24 180)
 					(length 2.54)
 					(name "MTDI"
 						(effects
@@ -2530,7 +2530,7 @@
 					(alternate "GPIO41" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 -12.7 180)
+					(at 22.86 -17.78 180)
 					(length 2.54)
 					(name "MTMS"
 						(effects
@@ -2549,7 +2549,7 @@
 					(alternate "GPIO42" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 -17.78 180)
+					(at 22.86 -20.32 180)
 					(length 2.54)
 					(name "U0TXD"
 						(effects
@@ -2569,7 +2569,7 @@
 					(alternate "GPIO43" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 -20.32 180)
+					(at 22.86 -22.86 180)
 					(length 2.54)
 					(name "U0RXD"
 						(effects
@@ -2625,7 +2625,7 @@
 					)
 				)
 				(pin no_connect line
-					(at 5.08 -35.56 90)
+					(at 5.08 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2644,7 +2644,7 @@
 					)
 				)
 				(pin no_connect line
-					(at 7.62 -35.56 90)
+					(at 7.62 -33.02 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2663,7 +2663,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -38.1 90)
+					(at 0 -35.56 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -2681,7 +2681,7 @@
 					)
 				)
 				(pin power_in line
-					(at -7.62 38.1 270)
+					(at -7.62 35.56 270)
 					(length 2.54)
 					(name "VDD3P3"
 						(effects
@@ -2699,7 +2699,7 @@
 					)
 				)
 				(pin power_in line
-					(at 7.62 38.1 270)
+					(at 7.62 35.56 270)
 					(length 2.54)
 					(name "VDDA"
 						(effects
@@ -3841,12 +3841,6 @@
 		(uuid "3f313682-356f-4730-be97-e8a07e85035b")
 	)
 	(junction
-		(at 243.84 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "673d31da-17c3-4cfe-8379-1c145db0a0d0")
-	)
-	(junction
 		(at 40.64 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3883,39 +3877,35 @@
 		(uuid "f8652939-f8cb-4ba6-95e3-7f9b5e8dac76")
 	)
 	(no_connect
-		(at 223.52 78.74)
+		(at 223.52 86.36)
 		(uuid "1539b2d4-f0f5-4bac-80fa-58be172911ad")
 	)
 	(no_connect
-		(at 223.52 88.9)
+		(at 223.52 93.98)
 		(uuid "26ef8df5-8de1-4d49-a21d-344ded559ed0")
 	)
 	(no_connect
-		(at 223.52 76.2)
+		(at 223.52 83.82)
 		(uuid "28d1c23e-cef8-41d2-85ab-4551be654306")
 	)
 	(no_connect
-		(at 223.52 73.66)
+		(at 223.52 81.28)
 		(uuid "4650e5c4-9c8b-4379-a629-adbc625ed140")
 	)
 	(no_connect
-		(at 223.52 91.44)
+		(at 223.52 96.52)
 		(uuid "7d5edd7c-85f0-4a01-bbdf-b71be60b77db")
 	)
 	(no_connect
-		(at 223.52 124.46)
-		(uuid "7f229ad4-887e-4455-8ff0-8b057bec2eaf")
-	)
-	(no_connect
-		(at 223.52 86.36)
+		(at 223.52 91.44)
 		(uuid "8ae1d058-e30c-47ca-b9ab-8f45a9f77f48")
 	)
 	(no_connect
-		(at 177.8 119.38)
+		(at 223.52 78.74)
 		(uuid "8f2f2541-2fc9-4671-90d1-7dc7e2b91a30")
 	)
 	(no_connect
-		(at 223.52 83.82)
+		(at 223.52 88.9)
 		(uuid "bed41791-c9be-4fbe-b022-91c3a96b2e4e")
 	)
 	(no_connect
@@ -3923,7 +3913,7 @@
 		(uuid "e9872e85-eeb4-400e-ac06-ff63b96e1c94")
 	)
 	(no_connect
-		(at 223.52 93.98)
+		(at 223.52 99.06)
 		(uuid "fd3f7f35-925d-417f-bac2-0582b6ed1d52")
 	)
 	(wire
@@ -3938,7 +3928,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 78.74) (xy 177.8 78.74)
+			(xy 172.72 83.82) (xy 177.8 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3998,7 +3988,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 104.14) (xy 228.6 104.14)
+			(xy 223.52 106.68) (xy 228.6 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4018,7 +4008,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 121.92) (xy 228.6 121.92)
+			(xy 223.52 119.38) (xy 228.6 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4028,7 +4018,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 104.14) (xy 177.8 104.14)
+			(xy 172.72 109.22) (xy 177.8 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4038,7 +4028,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 88.9) (xy 172.72 88.9)
+			(xy 177.8 93.98) (xy 172.72 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4068,7 +4058,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 63.5) (xy 177.8 63.5)
+			(xy 172.72 66.04) (xy 177.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4118,17 +4108,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 116.84) (xy 246.38 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "315141d6-dc52-4246-a3da-f840f91fae46")
-	)
-	(wire
-		(pts
-			(xy 177.8 96.52) (xy 172.72 96.52)
+			(xy 177.8 101.6) (xy 172.72 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4138,23 +4118,13 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 111.76) (xy 177.8 111.76)
+			(xy 172.72 121.92) (xy 177.8 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "362f70ff-d685-455d-808d-c1242b104631")
-	)
-	(wire
-		(pts
-			(xy 243.84 114.3) (xy 243.84 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37e6687f-b8a6-429e-8ff0-ef6f23071f06")
 	)
 	(wire
 		(pts
@@ -4168,7 +4138,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 81.28) (xy 177.8 81.28)
+			(xy 172.72 86.36) (xy 177.8 86.36)
 		)
 		(stroke
 			(width 0)
@@ -4258,23 +4228,13 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 66.04) (xy 177.8 66.04)
+			(xy 172.72 71.12) (xy 177.8 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "49d4d38e-0904-44f1-a4d0-d1759ae17b56")
-	)
-	(wire
-		(pts
-			(xy 246.38 114.3) (xy 243.84 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4da0e16e-f14d-4328-96ec-85e59eceee88")
 	)
 	(wire
 		(pts
@@ -4288,7 +4248,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 73.66) (xy 172.72 73.66)
+			(xy 177.8 78.74) (xy 172.72 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4318,7 +4278,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 76.2) (xy 177.8 76.2)
+			(xy 172.72 81.28) (xy 177.8 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4328,7 +4288,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 116.84) (xy 177.8 116.84)
+			(xy 223.52 76.2) (xy 228.6 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4348,7 +4308,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 124.46) (xy 177.8 124.46)
+			(xy 172.72 114.3) (xy 177.8 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4368,7 +4328,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 109.22) (xy 177.8 109.22)
+			(xy 172.72 119.38) (xy 177.8 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4378,7 +4338,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 109.22) (xy 228.6 109.22)
+			(xy 223.52 111.76) (xy 228.6 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4418,7 +4378,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 93.98) (xy 172.72 93.98)
+			(xy 177.8 99.06) (xy 172.72 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4438,7 +4398,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 101.6) (xy 228.6 101.6)
+			(xy 223.52 104.14) (xy 228.6 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4475,6 +4435,16 @@
 			(type default)
 		)
 		(uuid "8564dde4-0e7d-4377-a76f-49c4c317241e")
+	)
+	(wire
+		(pts
+			(xy 223.52 116.84) (xy 228.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8595961c-27f4-4d77-af68-71a8a82917bf")
 	)
 	(wire
 		(pts
@@ -4618,7 +4588,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 106.68) (xy 228.6 106.68)
+			(xy 223.52 109.22) (xy 228.6 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4698,7 +4668,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 71.12) (xy 177.8 71.12)
+			(xy 172.72 76.2) (xy 177.8 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4708,7 +4678,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 114.3) (xy 177.8 114.3)
+			(xy 223.52 73.66) (xy 228.6 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4728,7 +4698,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 101.6) (xy 172.72 101.6)
+			(xy 177.8 106.68) (xy 172.72 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4768,7 +4738,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 116.84) (xy 243.84 116.84)
+			(xy 223.52 121.92) (xy 228.6 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4798,7 +4768,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 129.54) (xy 177.8 129.54)
+			(xy 172.72 116.84) (xy 177.8 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4818,7 +4788,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 106.68) (xy 177.8 106.68)
+			(xy 172.72 111.76) (xy 177.8 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4838,7 +4808,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 83.82) (xy 177.8 83.82)
+			(xy 172.72 88.9) (xy 177.8 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4878,7 +4848,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 96.52) (xy 228.6 96.52)
+			(xy 223.52 101.6) (xy 228.6 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4918,7 +4888,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 86.36) (xy 177.8 86.36)
+			(xy 172.72 91.44) (xy 177.8 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4928,7 +4898,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 91.44) (xy 177.8 91.44)
+			(xy 172.72 96.52) (xy 177.8 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4948,7 +4918,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 99.06) (xy 177.8 99.06)
+			(xy 172.72 104.14) (xy 177.8 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4998,7 +4968,7 @@
 	)
 	(global_label "GNSS_TXO"
 		(shape input)
-		(at 246.38 116.84 0)
+		(at 228.6 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5007,7 +4977,7 @@
 		)
 		(uuid "04ec6e1c-78e3-444d-80c4-7022d96cea49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.38 116.84 0)
+			(at 228.6 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5021,7 +4991,7 @@
 	)
 	(global_label "IRIDIUM_RING"
 		(shape input)
-		(at 172.72 83.82 180)
+		(at 172.72 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5031,7 +5001,7 @@
 		)
 		(uuid "068cfba5-ec06-4269-9cdb-9f1494188f0c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.1233 83.82 0)
+			(at 158.1233 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5045,7 +5015,7 @@
 	)
 	(global_label "SC_PGOOD"
 		(shape output)
-		(at 172.72 104.14 180)
+		(at 172.72 109.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5055,7 +5025,7 @@
 		)
 		(uuid "0a5e3b47-587a-4bf1-b650-96f0554d18ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.4819 104.14 0)
+			(at 160.4819 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5092,7 +5062,7 @@
 	)
 	(global_label "LIPO_CHRG"
 		(shape input)
-		(at 172.72 109.22 180)
+		(at 172.72 119.38 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5102,7 +5072,7 @@
 		)
 		(uuid "0ee19961-42fe-4c1f-8e82-b0c26d392c4b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.3933 119.38 0)
+			(at 159.3933 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5116,17 +5086,16 @@
 	)
 	(global_label "USBD+"
 		(shape bidirectional)
-		(at 172.72 116.84 180)
-		(fields_autoplaced yes)
+		(at 228.6 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "1765885f-ffcb-4683-8f7c-8a2f50333184")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.9711 116.84 0)
+			(at 228.6 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5134,13 +5103,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
 	(global_label "MCU_RF"
 		(shape bidirectional)
-		(at 172.72 63.5 180)
+		(at 172.72 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5150,7 +5119,7 @@
 		)
 		(uuid "302a172d-b794-4f39-8c8f-fc8a88ddc947")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.2454 63.5 0)
+			(at 161.2454 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5164,7 +5133,7 @@
 	)
 	(global_label "IRIDIUM_EN"
 		(shape output)
-		(at 172.72 76.2 180)
+		(at 172.72 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5174,7 +5143,7 @@
 		)
 		(uuid "3ea5e51d-1d61-440a-8b19-720703f922b2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.1514 76.2 0)
+			(at 159.1514 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5211,7 +5180,7 @@
 	)
 	(global_label "BAT_ADC"
 		(shape input)
-		(at 172.72 96.52 180)
+		(at 172.72 101.6 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5221,7 +5190,7 @@
 		)
 		(uuid "538f6fc8-afbb-4f1b-be1b-03e7f967e286")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.6591 96.52 0)
+			(at 162.6591 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5275,7 @@
 	)
 	(global_label "IRIDIUM_PGOOD"
 		(shape input)
-		(at 172.72 88.9 180)
+		(at 172.72 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5316,7 +5285,7 @@
 		)
 		(uuid "631d497f-8ae5-4429-be8a-e2eac309a3f3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.1514 88.9 0)
+			(at 159.1514 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5330,7 +5299,7 @@
 	)
 	(global_label "IRIDIUM_AVAILABLE"
 		(shape input)
-		(at 172.72 86.36 180)
+		(at 172.72 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5340,7 +5309,7 @@
 		)
 		(uuid "634607c5-b1ef-4caa-8f98-7f0910ad7145")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.5466 86.36 0)
+			(at 158.5466 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5378,7 +5347,7 @@
 	)
 	(global_label "IRIDIUM_RXI"
 		(shape output)
-		(at 172.72 78.74 180)
+		(at 172.72 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5388,7 +5357,7 @@
 		)
 		(uuid "6a5fd16d-3a42-4acc-af26-7b303524aece")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.1599 78.74 0)
+			(at 155.1599 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5400,9 +5369,9 @@
 			)
 		)
 	)
-	(global_label "J5_PWR_EN_N"
-		(shape bidirectional)
-		(at 228.6 106.68 0)
+	(global_label "I2C1_SCL"
+		(shape output)
+		(at 228.6 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5411,7 +5380,7 @@
 		)
 		(uuid "6a6fb56e-128c-4b3c-afed-b7610f43de74")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 106.68 0)
+			(at 228.6 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5449,7 +5418,7 @@
 	)
 	(global_label "SC_EN"
 		(shape input)
-		(at 172.72 106.68 180)
+		(at 172.72 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5459,7 +5428,7 @@
 		)
 		(uuid "799973d0-c80f-4c10-8c20-8b45764971cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.5552 106.68 0)
+			(at 154.5552 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5521,7 +5490,7 @@
 	)
 	(global_label "GPIO0_BOOT"
 		(shape input)
-		(at 172.72 71.12 180)
+		(at 172.72 76.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5531,7 +5500,7 @@
 		)
 		(uuid "86fab0ef-f798-437b-81bf-145342ca5b59")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.1838 71.12 0)
+			(at 158.1838 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5545,7 +5514,7 @@
 	)
 	(global_label "SC_ADC"
 		(shape input)
-		(at 172.72 93.98 180)
+		(at 172.72 99.06 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5555,7 +5524,7 @@
 		)
 		(uuid "87ad0da4-fb5c-4c37-983c-d776529e48b0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.6591 93.98 0)
+			(at 162.6591 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +5538,7 @@
 	)
 	(global_label "MCU_32K_OUT"
 		(shape output)
-		(at 172.72 124.46 180)
+		(at 172.72 114.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5579,7 +5548,7 @@
 		)
 		(uuid "926b7969-6ca0-446f-b1d2-43434a41d9fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.4301 124.46 0)
+			(at 156.4301 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5593,7 +5562,7 @@
 	)
 	(global_label "SC_HICHG"
 		(shape output)
-		(at 172.72 99.06 180)
+		(at 172.72 104.14 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5603,7 +5572,7 @@
 		)
 		(uuid "95691381-956c-4a0a-bafd-7d23e41b9d32")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.8167 99.06 0)
+			(at 159.8167 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5617,7 +5586,7 @@
 	)
 	(global_label "IRIDIUM_TXO"
 		(shape input)
-		(at 172.72 81.28 180)
+		(at 172.72 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5627,7 +5596,7 @@
 		)
 		(uuid "9c83a159-718f-4eb0-a6e2-a0102f8082ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.1556 81.28 0)
+			(at 157.1556 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5641,7 +5610,7 @@
 	)
 	(global_label "IRIDIUM_VDD_EN"
 		(shape output)
-		(at 172.72 91.44 180)
+		(at 172.72 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5651,7 +5620,7 @@
 		)
 		(uuid "a2127aa1-03f1-45f8-8863-fefd202426ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.8082 91.44 0)
+			(at 163.8082 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5689,7 +5658,7 @@
 	)
 	(global_label "MCU_32K_IN"
 		(shape input)
-		(at 172.72 129.54 180)
+		(at 172.72 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5699,7 +5668,7 @@
 		)
 		(uuid "b8047472-95b2-4a49-9130-48e794ff4ed7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.1234 129.54 0)
+			(at 158.1234 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,9 +5680,9 @@
 			)
 		)
 	)
-	(global_label "I2C1_SCL"
-		(shape output)
-		(at 228.6 104.14 0)
+	(global_label "J5_PWR_EN_N"
+		(shape bidirectional)
+		(at 228.6 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5722,7 +5691,7 @@
 		)
 		(uuid "bbc9fad7-30d7-4cca-a003-3b775ba3403d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 104.14 0)
+			(at 228.6 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5736,7 +5705,7 @@
 	)
 	(global_label "MCU_EN"
 		(shape input)
-		(at 172.72 66.04 180)
+		(at 172.72 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5746,7 +5715,7 @@
 		)
 		(uuid "c038aa83-85e2-411f-994d-dd672d0640f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.2358 66.04 0)
+			(at 162.2358 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5729,7 @@
 	)
 	(global_label "VBUS_SENSE"
 		(shape bidirectional)
-		(at 172.72 101.6 180)
+		(at 172.72 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5769,7 +5738,7 @@
 		)
 		(uuid "c2e657cb-07f2-4549-9962-f30d9b7751a3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.72 101.6 0)
+			(at 172.72 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,17 +5752,16 @@
 	)
 	(global_label "USBD-"
 		(shape bidirectional)
-		(at 172.72 114.3 180)
-		(fields_autoplaced yes)
+		(at 228.6 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d0d8b5d6-6fc7-4b0d-8588-3f4f00040eda")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.9711 114.3 0)
+			(at 228.6 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5801,7 +5769,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -5831,99 +5799,6 @@
 	)
 	(global_label "I2C1_SDA"
 		(shape bidirectional)
-		(at 228.6 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dfd33cab-93c8-4bba-917c-961611e923b4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LIPO_DONE"
-		(shape input)
-		(at 172.72 111.76 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e13da27c-2c17-43b5-b404-ba5e92588add")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.9658 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "GNSS_1PPS"
-		(shape input)
-		(at 228.6 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e3816e31-61ca-4188-9a36-ae089f28c1f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_DATA"
-		(shape bidirectional)
-		(at 228.6 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e5006418-eb43-48f6-81e8-b6b5780ceedf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "GNSS_RXI"
-		(shape output)
 		(at 228.6 101.6 0)
 		(effects
 			(font
@@ -5931,7 +5806,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e7d16dc8-739a-48f9-a138-3539abb002db")
+		(uuid "dfd33cab-93c8-4bba-917c-961611e923b4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 228.6 101.6 0)
 			(hide yes)
@@ -5945,9 +5820,102 @@
 			)
 		)
 	)
+	(global_label "LIPO_DONE"
+		(shape input)
+		(at 172.72 121.92 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e13da27c-2c17-43b5-b404-ba5e92588add")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.9658 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GNSS_1PPS"
+		(shape input)
+		(at 228.6 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3816e31-61ca-4188-9a36-ae089f28c1f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LED_DATA"
+		(shape bidirectional)
+		(at 228.6 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5006418-eb43-48f6-81e8-b6b5780ceedf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GNSS_RXI"
+		(shape output)
+		(at 228.6 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7d16dc8-739a-48f9-a138-3539abb002db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "+3V3_SW_EN"
 		(shape input)
-		(at 172.72 73.66 180)
+		(at 172.72 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5957,7 +5925,7 @@
 		)
 		(uuid "ee5caf4c-c075-48ab-ba9e-a4eee21e06ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.8125 73.66 0)
+			(at 161.8125 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5995,7 +5963,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 134.62 0)
+		(at 200.66 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6005,7 +5973,7 @@
 		(dnp no)
 		(uuid "0b7db528-a6e9-454c-ad7f-faac32afa512")
 		(property "Reference" "#PWR043"
-			(at 200.66 140.97 0)
+			(at 200.66 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6016,7 +5984,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 138.43 0)
+			(at 200.66 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6026,7 +5994,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 134.62 0)
+			(at 200.66 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6037,7 +6005,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 134.62 0)
+			(at 200.66 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6048,7 +6016,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 134.62 0)
+			(at 200.66 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,8 +6120,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R8")
-		(at 200.66 96.52 0)
+		(lib_id "MCU_Espressif_upstream:ESP32-S3-PICO-1-N8R2")
+		(at 200.66 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6163,7 +6131,7 @@
 		(dnp no)
 		(uuid "1fcf2853-e41b-4861-8ced-7fe9721b4a33")
 		(property "Reference" "U1"
-			(at 180.34 55.88 0)
+			(at 203.2 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6173,8 +6141,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-S3-PICO-1-N8R8"
-			(at 203.2 135.89 0)
+		(property "Value" "ESP32-S3-PICO-1-N8R2"
+			(at 203.2 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6185,7 +6153,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm_ThermalVias"
-			(at 200.66 106.68 0)
+			(at 200.66 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6196,7 +6164,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-pico-1_datasheet_en.pdf"
-			(at 198.374 96.393 0)
+			(at 198.374 93.853 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6206,8 +6174,8 @@
 				)
 			)
 		)
-		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 8MB Octal-SPI In-Package PSRAM (GPIO33-37 and SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
-			(at 200.66 96.52 0)
+		(property "Description" "System-in-Package, ESP32-S3 SoC, 8MB In-Package flash, 2MB Quad-SPI In-Package PSRAM (SPICS1 used internally), Wi-Fi 802.11b/g/n, Bluetooth 5 LE, 32-bit dual-core, 3.0-3.6V, external antenna, QFN-56"
+			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6217,8 +6185,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C7545129"
-			(at 200.66 96.52 0)
+		(property "LCSC" "C7558093"
+			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6229,7 +6197,7 @@
 			)
 		)
 		(property "Manufacturer" "ESPRESSIF(乐鑫)"
-			(at 200.66 96.52 0)
+			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8383,7 +8351,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 246.38 114.3 270)
+		(at 228.6 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8391,10 +8359,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9fe74dd3-12d3-4bba-a577-e53db0d7606f")
 		(property "Reference" "TP2"
-			(at 251.46 113.0299 90)
+			(at 233.68 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8405,7 +8372,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 251.46 115.5699 90)
+			(at 233.68 118.1099 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8417,7 +8384,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 246.38 119.38 0)
+			(at 228.6 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8428,7 +8395,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 119.38 0)
+			(at 228.6 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8439,7 +8406,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 246.38 114.3 0)
+			(at 228.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9484,10 +9451,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e9239048-13dc-4de1-a8df-9f17c3852af1")
 		(property "Reference" "TP1"
-			(at 233.68 113.0299 90)
+			(at 233.68 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
