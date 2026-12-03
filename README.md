@@ -1,6 +1,6 @@
 # Iridium 9603 ESP32S3
 
-A battery-powered Iridium Short Burst Data (SBD) communicator on one 35 × 60 mm two-layer board: an Iridium 9603N modem, a u-blox MAX-M10S GNSS receiver and an ESP32-S3 SiP (ESP32-S3-PICO-1-N8R2, U1) share a single external antenna through an RF switch. A LiPo cell on J3 powers the board and charges from the USB-C port (J1), a supercapacitor charger (U2) supplies the modem's transmit bursts, and a 4-pin header (J5) carries I²C and switched 3.3 V for an add-on board.
+A battery-powered Iridium Short Burst Data (SBD) communicator on one 35 × 60 mm two-layer board: an Iridium 9603N modem and a u-blox MAX-M10S GNSS receiver share a single external antenna through an RF switch, and an ESP32-S3 SiP (ESP32-S3-PICO-1-N8R2, U1) has its own 2.4 GHz PCB trace antenna. A LiPo cell on J3 powers the board and charges from the USB-C port (J1), a supercapacitor charger (U2) supplies the modem's transmit bursts, and a 4-pin header (J5) carries I²C and switched 3.3 V for an add-on board.
 
 This page documents the hardware: the block diagram, the hardware revision scheme and the GPIO assignment of each revision. The schematic is the source of truth, and net names below are the names used in it.
 
