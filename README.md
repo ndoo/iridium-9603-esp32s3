@@ -209,6 +209,10 @@ GPIO21 is free and has an RTC function, GPIO33 to GPIO37 are bonded out on this 
 
 Rendered with [kicad-render](https://github.com/linalinn/kicad-render)
 
+## Web views
+
+The [project site](https://ndoo.github.io/iridium-9603-esp32s3/) is rebuilt on every push to `main` and has an interactive BOM, a schematic and PCB viewer, and the schematic sheets as SVG.
+
 ## Libraries
 
 ### Iridium 9603 modem
