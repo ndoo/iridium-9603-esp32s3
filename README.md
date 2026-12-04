@@ -106,10 +106,12 @@ Revisions `0.x.y` form the prototype series. `1.0.0` is the first revision decla
 |---|---|
 | `v0.1.0` | First prototype and first orderable PCB |
 
-A revision is released by tagging the commit that carries its design files:
+A revision is released by tagging the commit that carries its design files, pushing the tag and publishing a GitHub release for it, which rebuilds the project site:
 
 ```sh
 git tag -a v0.1.0 -m "Hardware v0.1.0"
+git push origin v0.1.0
+gh release create v0.1.0 --verify-tag --title "Hardware v0.1.0"
 ```
 
 ## GPIO assignment
@@ -211,7 +213,7 @@ Rendered with [kicad-render](https://github.com/linalinn/kicad-render)
 
 ## Web views
 
-The [project site](https://ndoo.github.io/iridium-9603-esp32s3/) is rebuilt on every push to `main` and has an interactive BOM, a schematic and PCB viewer, and the schematic sheets as SVG.
+The [project site](https://ndoo.github.io/iridium-9603-esp32s3/) is rebuilt for each published release and has an interactive BOM, a schematic and PCB viewer, and the schematic sheets as SVG.
 
 ## Libraries
 
