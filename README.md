@@ -219,12 +219,13 @@ The [project site](https://ndoo.github.io/iridium-9603-esp32s3/) is rebuilt for 
 
 ### Iridium 9603 modem
 
-The 9603 modem (U4) comes from the [Iridium Modules KiCad library](https://github.com/ndoo/iridium-kicad-lib), release [v0.3.0](https://github.com/ndoo/iridium-kicad-lib/releases/tag/v0.3.0). It is not included in this repository, so install it before opening the project:
+The 9603 modem (U4) comes from the [Iridium modules KiCad library](https://github.com/ndoo/iridium-kicad-lib), release [v1.0.0](https://github.com/ndoo/iridium-kicad-lib/releases/tag/v1.0.0), which KiCad installs through its Plugin and Content Manager. It is not included in this repository, so install it before opening the project, in KiCad 10 or later:
 
-1. Download `Iridium_Modules-kicad-lib.zip` from the release and extract it to a folder of your choice.
-2. **Symbol**: in KiCad, Preferences > Manage Symbol Libraries, add `Iridium_Modules.kicad_sym` with the nickname `Iridium_Modules`.
-3. **Footprint**: Preferences > Manage Footprint Libraries, add `Iridium_Modules.pretty` with the nickname `Iridium_Modules`.
-4. **3D model**: Preferences > Configure Paths, set `IRIDIUM_MODULES_3DMODEL_DIR` to the extracted folder.
+1. Open the Plugin and Content Manager and click Manage.
+2. Add the repository `https://ndoo.github.io/iridium-kicad-lib/repository.json`.
+3. Select the "Iridium modules" repository, install either of its packages and click Apply Pending Changes.
+
+Both packages provide the library `PCM_RF_Module_Iridium` that the project uses, and differ only in their 3D models. Each [release](https://github.com/ndoo/iridium-kicad-lib/releases) also has a zip of each package for manual installation, with instructions in its `INSTALL.txt`.
 
 ### Project libraries
 
